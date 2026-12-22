@@ -1,6 +1,25 @@
+<div align="center">
+
 # 💈 FadeMaster
 
 **Telegram-бот для онлайн-записи клиентов в барбершоп**
+
+Удобный выбор услуги, мастера и свободного времени прямо в мессенджере.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+[Возможности](#-возможности) ·
+[Роли](#-роли-пользователей) ·
+[Технологии](#-технологии) ·
+[Быстрый старт](#-быстрый-старт) ·
+[Структура](#-структура-проекта)
+
+</div>
+
+---
 
 FadeMaster помогает клиентам выбирать услуги и мастеров, находить свободное время и управлять своими записями. Для сотрудников и администратора предусмотрены инструменты управления услугами, мастерами, расписанием и доступом пользователей.
 
@@ -30,7 +49,7 @@ FadeMaster помогает клиентам выбирать услуги и м
 | **Мастер** | Просмотр собственного расписания и доступных рабочих записей. |
 | **Администратор** | Управление услугами, мастерами, расписанием и ролями пользователей. |
 
-## 🛠️ Технологии
+## 💻 Технологии
 
 | Технология | Назначение |
 | --- | --- |
@@ -47,8 +66,8 @@ FadeMaster помогает клиентам выбирать услуги и м
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/USERNAME/FadeMaster.git
-cd FadeMaster
+git clone https://github.com/Phenomenalssss/barbershopbot.git
+cd barbershopbot
 ```
 
 ### 2. Создание виртуального окружения
@@ -71,11 +90,8 @@ source .venv/bin/activate
 
 ### 3. Установка зависимостей
 
-Установите зависимости проекта. Модуль `console_logger.py` также использует пакет `rich`, поэтому он устанавливается отдельной командой:
-
 ```bash
 pip install -r requirements.txt
-pip install rich
 ```
 
 ### 4. Настройка переменных окружения
@@ -120,10 +136,10 @@ python main.py
 
 Таблицы создаются при запуске приложения с помощью SQLAlchemy.
 
-## 🗂️ Структура проекта
+## 📁 Структура проекта
 
 ```text
-FadeMaster/
+barbershopbot/
 │
 ├── main.py              # Точка входа, запуск бота и фоновой задачи
 ├── config.py            # Загрузка конфигурации из .env
@@ -149,4 +165,10 @@ FadeMaster/
 
 ---
 
+<div align="center">
+
 **FadeMaster — удобная онлайн-запись в барбершоп прямо в Telegram.**
+
+Автор: [@Phenomenalssss](https://github.com/Phenomenalssss)
+
+</div>

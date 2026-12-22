@@ -5,11 +5,6 @@
 хранятся в файле .env, который НЕ должен попадать в git
 (он добавлен в .gitignore).
 
-Как пользоваться:
-1. Скопируйте .env.example в .env:  cp .env.example .env
-2. Впишите в .env свои реальные значения.
-3. Больше нигде в коде секреты не хардкодятся — импортируйте их отсюда:
-       from config import BOT_TOKEN, DATABASE_URL
 """
 import os
 from dotenv import load_dotenv
