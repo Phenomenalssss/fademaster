@@ -66,8 +66,8 @@ FadeMaster помогает клиентам выбирать услуги и м
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/Phenomenalssss/barbershopbot.git
-cd barbershopbot
+git clone https://github.com/Phenomenalssss/fademaster.git
+cd fademaster
 ```
 
 ### 2. Создание виртуального окружения
@@ -139,7 +139,7 @@ python main.py
 ## 📁 Структура проекта
 
 ```text
-barbershopbot/
+fademaster/
 │
 ├── main.py              # Точка входа, запуск бота и фоновой задачи
 ├── config.py            # Загрузка конфигурации из .env
